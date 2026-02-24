@@ -1,0 +1,139 @@
+;СОБЫТИЕ:день рождения
+
+; Январь
+04/01 Till Lindemann (Rammstein)
+10/01/ Michael Shenker 
+14/01 Zakk Wylde (Ozzy, Black Label Society)
+26/01/1957 Eddie Van Halen
+27/01 Rex (Pantera)
+27/01/1968 Mike Patton (Faith No More, Mr. Bungle)
+
+; Февраль
+04/02/1948 Alice Cooper
+04/02/1963 Noodles (The Offspring)
+06/02/1962 Axl W Rose (Guns N Roses)
+08/02/1961 Vince Neil (Motley Crue)
+10/02/1962 Cliff Burton (Metallica)
+11/02/1964 Sheryl Crow
+12/02/1952 Петра Подгородецкого (Машина времени)
+13/02/1974 Robbie Williams
+13/02/1961 Henry Rollins
+16/02/1964 Dave Lombardo (Slayer, Grip Inc.)
+19/02/1948 Tony Iommi (Black Sabbath)
+20/02/1967 Curt Cobain (Nirvana)
+
+; Март
+02/03/1962 John Bon Jovi
+04/03/1963 Jason Newsted (Metallica, Echobrain)
+12/03/1957 Steve Harris (Iron Maiden)
+15/03/1955 Dee Snider (Twisted Sister)
+22/03/1948 Andrew Lloyd Webber
+26/03/1948 Steven Tyler (Aerosmith)
+30/03/1945 Eric Clapton
+31/03/1959 Angus Young (AC/DC)
+
+; Апрель
+04/04/1953 Gary Moore
+14/04/1945 Ritchie Blackmore (Deep Purple, Blackmore's Night)
+27/04/1951 Ace Frehley (Kiss)
+
+; Май
+13/05/1950 Peter Gabriel
+13/05/1950 Stevie Wonder
+17/05/1965 Trent Reznor (Nine Inch Nails)
+19/05/1949 Dusty Hill (ZZ Top)
+25/05/1976 Sandra Nasic (Guano Apes)
+25/05/1948 Klaus Meine (Scorpions)
+26/05/1964 Lenny Kravitz 
+28/05/1968 Kylie Minogue
+
+; Июнь
+01/06/1974 Alanis Morissette
+03/06/1964 Kerry King (Slayer)
+06/06/1960 Stevie Vai
+09/06/1941 John Lord (Deep Purple)
+14/06/1957 King Diamond
+16/06/1968 Макса Покровского (Ногу свело)
+18/06/1942 Paul McCartney
+20/06/1955 Michael Antony (Van Halen)
+23/06/1955 Glenn Danzig
+29/06/1948 Ian Paise (Deep Purple)
+30/06/1964 Ingwie Malmsteen
+30/06/ Phil Anselmo (Pantera)
+
+; Июль
+15/07/1956 Joe Satriani
+17/07/1947 Brian May (Queen)
+17/07/1949 Geezer Butler (Black Sabbath)
+22/07/1967 Pat Badger (Extreme)
+24/07/1961 Paul Geary (Extreme)
+26/07/1961 Gary Cherone (Extreme)
+26/07 Mick Jagger (Rolling Stones)
+
+; Август
+03/08/1963 James Hetfield (Metallica)
+05/08/1955 Alex Van Halen
+07/08/1958 Bruce Dickinson (Iron Maiden)
+09/08/1963 Whitney Houston
+12/08/1949 Mark Knopfler (Dire Straits)
+19/08/1945 Ian Gillan (Deep Purple)
+19/08/1951 John Deacon (Queen)
+20/08/1948 Robert Plant (Led Zeppellin)
+20/08/ Dimebag Darrell (Pantera)
+21/08/1952 Glen Hughes
+24/08/1963 John Bush (Armored Saint, Anthrax)
+24/08/1968 Andreas Kisser (Sepultura)
+25/08/1949 Gene Simmons (Kiss)
+25/08/1951 Rob Halford (Judas Priest)
+26/08/1976 Zемфиру
+29/08/1958 Michael Jackson
+31/08/1952 Rudolf Shenker (Scorpions)
+
+; Сентябрь
+04/09/1950 Blacky Lawless (WASP)
+05/09/1946 Freddy Mercury
+10/09/1950 Joe Perry (Aerosmith)
+13/09/1961 Dave Mustaine (Megadeth)
+20/09/1966 Nuno Bettencourt (Extreme)
+22/09/1951 David Coverdale (Whitesnake)
+28/09/1954 George Lynch
+29/09/1968 Alex Schkolnick (Testament)
+
+; Октябрь
+02/10/1954 Sting
+03/10/1962 Tommy Lee
+05/10/1947 Brian Johnson (AC/DC)
+05/10/1938 Joe Dassin
+10/10/1955 David Lee Roth
+13/10/1947 Sammy Hagar 
+16/10 Flea (Red Hot Chili Peppers)
+24/10/1947 Glenn Tipton (Judas Priest)
+25/10/1950 Chris Norman (Smokie)
+25/10/1955 Mattias Jabbs (Scorpions)
+31/10/1963 Mikey Dee (King Diamond)
+
+; Ноябрь
+01/11/1962 Anthony Kiedis (Red Hot Chili Peppers)
+03/11 Vinnie Paul (Pantera)
+18/11/1962 Kirk Hammett (Metallica)
+26/11/1939 Tina Turner
+27/11 Jimi Hendrix
+30/11 Roger Glover (Deep Purple)
+
+; Декабрь
+03/12/1948 Ozzy Osbourne
+08/12/1943 Jim Morrison (Doors)
+08/12/1962 Marty Friedman (Megadeth)
+11/12 Dave Eleffson (Megadeth)
+12/12 Rhandy Rhoads (Ozzy Osbourne)
+13/12/1949 Ted Nugent
+20/12/1947 Peter Kriss (Kiss)
+21/12/1940 Frank Zappa
+23/12/1958 Dave Murray (Iron Maiden)
+24/12/1945 Lemmy Kilmister (Motorhead)
+25/12/1958 Константина Кинчева (Алиса)
+26/12/1963 Lars Ulrich (Metallica)
+29/12/1966 Dexter (The Offspring)
+31/12/1951 Tom Hamilton (Aerosmith)
+31/12 Scott Ian (Anthrax)
+
